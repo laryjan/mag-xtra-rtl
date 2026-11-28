@@ -1,0 +1,14 @@
+.search .add_to_cart_inline {
+  border: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+.search .page_content .woocommerce-Price-amount.amount {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 1em 0 8px;
+}

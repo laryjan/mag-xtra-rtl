@@ -1,0 +1,91 @@
+.elementor-314 .elementor-element.elementor-element-c346af4 .services {
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  background-image: linear-gradient(90deg, rgba(29, 30, 33, 0.8), rgba(29, 30, 33, 0.8)), url("../images/travel-6.jpg");
+  padding: 40px;
+  border-radius: 6px;
+}
+
+.elementor-314 .elementor-element.elementor-element-c346af4 .services .service_img:not(.service_number) {
+  width: 80px;
+  height: 80px;
+  margin-right: auto;
+  margin-left: auto;
+  display: table;
+}
+
+.elementor-314 .elementor-element.elementor-element-9c02d8b .services {
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  background-image: linear-gradient(90deg, rgba(29, 30, 33, 0.8), rgba(29, 30, 33, 0.8)), url("../images/post-5.jpg");
+  padding: 40px;
+  border-radius: 6px;
+}
+
+.elementor-314 .elementor-element.elementor-element-9c02d8b .services .service_img:not(.service_number) {
+  width: 80px;
+  height: 80px;
+  margin-right: auto;
+  margin-left: auto;
+  display: table;
+}
+
+.elementor-314 .elementor-element.elementor-element-b6fb7cc .services {
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  background-image: linear-gradient(90deg, rgba(29, 30, 33, 0.8), rgba(29, 30, 33, 0.8)), url("../images/tech-4.jpg");
+  padding: 40px;
+  border-radius: 6px;
+}
+
+.elementor-314 .elementor-element.elementor-element-b6fb7cc .services .service_img:not(.service_number) {
+  width: 80px;
+  height: 80px;
+  margin-right: auto;
+  margin-left: auto;
+  display: table;
+}
+
+.elementor-314 .elementor-element.elementor-element-046d059 {
+  width: var( --container-widget-width, 100% );
+  max-width: 100%;
+  --container-widget-width: 100%;
+  --container-widget-flex-grow: 0;
+}
+
+.elementor-314 .elementor-element.elementor-element-046d059 .services {
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  background-image: linear-gradient(90deg, rgba(29, 30, 33, 0.8), rgba(29, 30, 33, 0.8)), url("../images/sport-2.jpg");
+  padding: 40px;
+  border-radius: 6px;
+}
+
+.elementor-314 .elementor-element.elementor-element-046d059 .services .service_img:not(.service_number) {
+  width: 80px;
+  height: 80px;
+  margin-right: auto;
+  margin-left: auto;
+  display: table;
+}
+
+.elementor-314 .elementor-element.elementor-element-c1b233a .services {
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  background-image: linear-gradient(90deg, rgba(29, 30, 33, 0.8), rgba(29, 30, 33, 0.8)), url("../images/ent-3.jpg");
+  padding: 40px;
+  border-radius: 6px;
+}
+
+.elementor-314 .elementor-element.elementor-element-c1b233a .services .service_img:not(.service_number) {
+  width: 80px;
+  height: 80px;
+  margin-right: auto;
+  margin-left: auto;
+  display: table;
+}

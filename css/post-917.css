@@ -1,0 +1,44 @@
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_grid .slick-list {
+  margin-left: calc(-20px / 2);
+  margin-right: calc(-20px / 2);
+  margin-bottom: -20px;
+  width: calc(100% + 20px);
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_grid:not(.cz_justified) .cz_grid_item > div {
+  margin: 0 calc(20px / 2) 20px;
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_justified .cz_grid_item {
+  --codevz-justified-gap: 20px;
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .slick-slide {
+  margin: 0 calc(20px / 2);
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 > .elementor-widget-container {
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_grid .cz_grid_link:before {
+  background-color: transparent;
+  background-image: linear-gradient(180deg, transparent, #1d1e20);
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_grid .cz_grid_item:hover .cz_grid_link:before {
+  background-color: transparent;
+  background-image: linear-gradient(180deg, transparent, #55b2f3);
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_grid .cz_grid_details .cz_grid_post_title {
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.elementor-917 .elementor-element.elementor-element-21ef7a88 .cz_grid .cz_grid_details small {
+  margin-right: 20px;
+  margin-bottom: 10px;
+  margin-left: 20px;
+}

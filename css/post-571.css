@@ -1,0 +1,19 @@
+.elementor-571 .elementor-element.elementor-element-86f8454 .cz_tabs .cz_tab_a {
+  color: #ffffff;
+  border-style: solid;
+  border-bottom-width: 2px;
+  border-color: transparent;
+}
+
+.elementor-571 .elementor-element.elementor-element-86f8454 .cz_tabs .cz_tab_a:hover {
+  color: #55b2f3;
+  border-style: solid;
+  border-color: #55b2f3;
+}
+
+.elementor-571 .elementor-element.elementor-element-86f8454 .cz_tabs .cz_tab_a.active,
+.elementor-571 .elementor-element.elementor-element-86f8454 .cz_tabs .cz_tab_a.cz_active {
+  color: #55b2f3;
+  border-style: solid;
+  border-color: #55b2f3;
+}
